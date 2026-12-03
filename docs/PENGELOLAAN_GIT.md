@@ -23,3 +23,16 @@ Git digunakan untuk mencatat perubahan kode sumber aplikasi SIPUS dan membantu p
 
 ## Kesimpulan
 Penggunaan Git membantu pengelolaan versi aplikasi SIPUS agar perubahan kode lebih terstruktur, terdokumentasi, dan tersimpan di repository GitHub.
+## 7. Alur Pull Request
+
+Pull Request digunakan untuk mengajukan penggabungan
+perubahan dari branch fitur ke branch main.
+
+Tahapan Pull Request:
+1. Membuat branch fitur.
+2. Melakukan perubahan pada file proyek.
+3. Menyimpan perubahan menggunakan git commit.
+4. Mengunggah branch ke GitHub.
+5. Membuat Pull Request.
+6. Melakukan pemeriksaan perubahan.
+7. Melakukan merge ke branch main.
